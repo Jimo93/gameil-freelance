@@ -887,6 +887,10 @@ body.lb-lock { overflow: hidden; }
   .hero-actions .btn { flex: 1 1 auto; }
 }
 
+@media (max-width: 560px) {
+  .header-cta .btn-ghost { display: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *,
@@ -895,6 +899,22 @@ body.lb-lock { overflow: hidden; }
     animation-duration: 0.001ms !important;
     transition-duration: 0.001ms !important;
   }
+}
+
+/* ---------- header + contact CTAs ---------- */
+
+.header-cta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
 }
 
 /* ---------- theme switcher ---------- */
