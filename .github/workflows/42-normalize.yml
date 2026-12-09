@@ -15,12 +15,12 @@ jobs:
           changed=0
           for f in $(git ls-files | grep -vE '^\.github/' | grep -E '(^|/)[0-9]+-[^/]+$' || true); do
             d=$(dirname "$f"); b=$(basename "$f"); n=$(printf '%s' "$b" | sed -E 's/^[0-9]+-//')
-            if [ -e "$d/$n" ]; then git rm -q "$f"; else git mv "$f" "$d/$n"; fi
+            if [ -e "$d/$n" ]; then git rm -qf "$f"; else git mv "$f" "$d/$n"; fi
             changed=1
           done
           for f in probe.txt assets/probe.txt portrait.jpg work-deck.webp work-cv.webp work-plan.webp work-products.webp; do
             if [ -f "$f" ] && { [ "$f" = "probe.txt" ] || [ "$f" = "assets/probe.txt" ] || [ -f "assets/$(basename "$f")" ]; }; then
-              git rm -q "$f"; changed=1
+              git rm -qf "$f"; changed=1
             fi
           done
           if [ "$changed" = "1" ]; then
