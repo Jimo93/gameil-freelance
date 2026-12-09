@@ -1,0 +1,31 @@
+name: normalize-filenames
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  normalize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: strip upload prefixes and remove duplicates
+        run: |
+          set -e
+          changed=0
+          for f in $(git ls-files | grep -E '(^|/)[0-9]+-[^/]+$' || true); do
+            d=$(dirname "$f"); b=$(basename "$f"); n=$(printf '%s' "$b" | sed -E 's/^[0-9]+-//')
+            git mv "$f" "$d/$n"
+            changed=1
+          done
+          for f in probe.txt assets/probe.txt portrait.jpg work-deck.webp work-cv.webp work-plan.webp work-products.webp; do
+            if [ -f "$f" ] && { [ "$f" = "probe.txt" ] || [ "$f" = "assets/probe.txt" ] || [ -f "assets/$(basename "$f")" ]; }; then
+              git rm -q "$f"; changed=1
+            fi
+          done
+          if [ "$changed" = "1" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Normalize file names"
+            git push
+          fi
