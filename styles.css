@@ -1027,3 +1027,41 @@ body.lb-lock { overflow: hidden; }
 :root[data-theme="navy"] .btn-primary,
 :root[data-theme="navy"] .btn-primary:hover,
 :root[data-theme="navy"] .work-btn:hover { color: #0E1A2B; }
+
+/* ---------- brand ---------- */
+
+.site-header .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-direction: row;
+}
+
+.brand-mark {
+  width: 38px;
+  height: 38px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--teal);
+  color: #fff;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 21px;
+  line-height: 1;
+  padding-bottom: 3px;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.brand-tag {
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: var(--muted);
+  margin-top: 2px;
+}
