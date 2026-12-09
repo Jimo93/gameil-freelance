@@ -13,7 +13,7 @@ jobs:
         run: |
           set -e
           changed=0
-          for f in $(git ls-files | grep -E '(^|/)[0-9]+-[^/]+$' || true); do
+          for f in $(git ls-files | grep -vE '^\.github/' | grep -E '(^|/)[0-9]+-[^/]+$' || true); do
             d=$(dirname "$f"); b=$(basename "$f"); n=$(printf '%s' "$b" | sed -E 's/^[0-9]+-//')
             git mv "$f" "$d/$n"
             changed=1
