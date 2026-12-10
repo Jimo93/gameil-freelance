@@ -3,17 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>حرف — استوديو محتوى وتصميم</title>
-<meta name="description" content="حرف — استوديو محتوى وتصميم. عروض تقديمية، CV متوافق مع أنظمة التتبع (ATS)، خطط محتوى، ووصف منتجات للمتاجر. أسعار معلنة ومواعيد تسليم واضحة.">
-<meta name="theme-color" content="#FFFDF9">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23116466'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23FF9E6D'/%3E%3C/svg%3E">
+<title>خلصانة | KHALSANA — حلول العمل الحر</title>
+<meta name="description" content="خلصانة | KHALSANA — FREELANCE SOLUTIONS. عروض تقديمية، CV متوافق مع أنظمة التتبع (ATS)، خطط محتوى، ووصف منتجات للمتاجر. أسعار معلنة ومواعيد تسليم واضحة.">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230B0B0C'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%231FA7A0'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
 <meta property="og:type" content="profile">
 <meta property="og:locale" content="ar_EG">
-<meta property="og:title" content="حرف — استوديو محتوى وتصميم">
-<meta property="og:description" content="حرف — استوديو محتوى وتصميم. عروض تقديمية، CV متوافق مع ATS، خطط محتوى، ووصف منتجات للمتاجر. أسعار معلنة ومواعيد تسليم واضحة.">
+<meta property="og:title" content="خلصانة | KHALSANA — حلول العمل الحر">
+<meta property="og:site_name" content="خلصانة | KHALSANA">
+<meta property="og:description" content="خلصانة | KHALSANA — FREELANCE SOLUTIONS. عروض تقديمية، CV متوافق مع ATS، خطط محتوى، ووصف منتجات للمتاجر. أسعار معلنة ومواعيد تسليم واضحة.">
 <meta property="og:image" content="assets/portrait.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="styles.css">
@@ -23,10 +24,12 @@
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="#top">
-      <span class="brand-mark" aria-hidden="true">ح</span>
+      <!-- مكان الشعار: لما يجهز ملف العلامة حط هنا سطر زي
+           <img class="brand-mark" src="assets/khalsana-mark.svg" alt="خلصانة">
+           والمساحة جاهزة له -->
       <span class="brand-text">
-        <span class="brand-name">حرف</span>
-        <span class="brand-tag">الحرف اللي بيفضل</span>
+        <span class="brand-name">خلصانة</span>
+        <span class="brand-latin" dir="ltr">KHALSANA</span>
       </span>
     </a>
     <nav class="nav" aria-label="أقسام الصفحة">
@@ -35,17 +38,6 @@
       <a href="#process">طريقة الشغل</a>
       <a href="#platforms">المنصات</a>
     </nav>
-    <div class="theme-switch">
-      <button class="theme-btn" type="button" id="theme-btn" aria-expanded="false" aria-controls="theme-menu" aria-label="تغيير ألوان الصفحة">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.6a2.4 2.4 0 0 0 0-4.8h-.6a2.1 2.1 0 0 1 0-4.2h3a4.9 4.9 0 0 0 0-9H12Z"/><circle cx="7.6" cy="10.6" r="1"/><circle cx="10.2" cy="7" r="1"/><circle cx="15" cy="7.4" r="1"/></svg>
-      </button>
-      <div class="theme-menu" id="theme-menu" hidden>
-        <button type="button" class="theme-opt" data-set-theme="default"><span class="sw" style="--a:#FFFDF9;--b:#116466;--c:#FF9E6D"></span>الأساسي</button>
-        <button type="button" class="theme-opt" data-set-theme="mocha"><span class="sw" style="--a:#FAF4EC;--b:#7A5C4F;--c:#B76E79"></span>بيج وموكا</button>
-        <button type="button" class="theme-opt" data-set-theme="sky"><span class="sw" style="--a:#FFFFFF;--b:#1B7DB8;--c:#F2B705"></span>أبيض وسماوي</button>
-        <button type="button" class="theme-opt" data-set-theme="navy"><span class="sw" style="--a:#0E1A2B;--b:#2EC4B6;--c:#FF8A5B"></span>كحلي غامق</button>
-      </div>
-    </div>
     <div class="header-cta">
       <a class="btn btn-primary btn-sm" href="https://t.me/harf_orders_bot" target="_blank" rel="noopener">اطلب من البوت</a>
       <a class="btn btn-ghost btn-sm" href="https://harf-bot.deal20.workers.dev/app/" target="_blank" rel="noopener">املأ الاستمارة</a>
@@ -65,12 +57,12 @@
       </div>
 
       <div class="hero-copy">
-        <p class="eyebrow">استوديو محتوى وتصميم</p>
+        <p class="eyebrow">حلول العمل الحر</p>
         <h1 class="hero-name">
-          <span class="name-ar">حرف</span>
-          <span class="name-latin" dir="ltr">Harf</span>
+          <span class="name-ar">خلصانة</span>
+          <span class="name-latin" dir="ltr">KHALSANA</span>
         </h1>
-        <p class="hero-tagline">الحرف اللي بيفضل</p>
+        <p class="hero-tagline" dir="ltr">FREELANCE SOLUTIONS</p>
         <p class="hero-lede">أنا جميل أحمد، وبجهّز عروض تقديمية، CV متوافق مع أنظمة التتبع (ATS)، وخطط محتوى ووصف منتجات للمتاجر.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://t.me/harf_orders_bot" target="_blank" rel="noopener">اطلب من البوت</a>
@@ -368,8 +360,8 @@
       <li><a href="https://www.linkedin.com/in/gameil-ahmed-910aa6288/" target="_blank" rel="noopener">لينكدإن</a></li>
     </ul>
     <div class="footer-inner">
-      <p class="footer-brand">حرف <span class="footer-latin" dir="ltr">Harf</span></p>
-      <p class="footer-note">الحرف اللي بيفضل · 2026</p>
+      <p class="footer-brand">خلصانة <span class="footer-latin" dir="ltr">KHALSANA</span></p>
+      <p class="footer-note" dir="ltr">FREELANCE SOLUTIONS · 2026</p>
     </div>
   </div>
 </footer>
@@ -384,49 +376,6 @@
   </div>
 </div>
 
-<script>
-(function () {
-  var root = document.documentElement;
-  var key = 'gameil-theme';
-  var saved = null;
-  try { saved = localStorage.getItem(key); } catch (e) {}
-  if (saved === 'mocha' || saved === 'sky' || saved === 'navy') { root.setAttribute('data-theme', saved); }
-
-  var btn = document.getElementById('theme-btn');
-  var menu = document.getElementById('theme-menu');
-  if (!btn || !menu) { return; }
-
-  function current() { return root.getAttribute('data-theme') || 'default'; }
-  function mark() {
-    Array.prototype.forEach.call(menu.querySelectorAll('.theme-opt'), function (o) {
-      o.setAttribute('aria-current', o.getAttribute('data-set-theme') === current() ? 'true' : 'false');
-    });
-  }
-  function close() { menu.hidden = true; btn.setAttribute('aria-expanded', 'false'); }
-
-  btn.addEventListener('click', function (e) {
-    e.stopPropagation();
-    menu.hidden = !menu.hidden;
-    btn.setAttribute('aria-expanded', String(!menu.hidden));
-    if (!menu.hidden) { mark(); }
-  });
-
-  menu.addEventListener('click', function (e) {
-    var t = e.target.closest('[data-set-theme]');
-    if (!t) { return; }
-    var v = t.getAttribute('data-set-theme');
-    if (v === 'default') { root.removeAttribute('data-theme'); } else { root.setAttribute('data-theme', v); }
-    try { localStorage.setItem(key, v === 'default' ? '' : v); } catch (err) {}
-    mark();
-    close();
-  });
-
-  document.addEventListener('click', function (e) {
-    if (!menu.hidden && !menu.contains(e.target) && e.target !== btn) { close(); }
-  });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { close(); } });
-})();
-</script>
 
 <script>
 (function () {
@@ -468,3 +417,4 @@
 
 </body>
             </html>
+
